@@ -16,11 +16,12 @@ const skillGroups = [
 		items: [
 			"Go",
 			"Docker",
-			"GitLab CI/CD",
-			"GitHub Actions",
+			"Hamgit (GitLab) CI/CD",
 			"PostgreSQL",
 			"Redis",
 			"Nginx",
+			"Prometheus",
+			"Grafana",
 		],
 	},
 	{
@@ -56,7 +57,7 @@ const work = [
 		name: "Mahoura",
 		href: "https://mahourabeauty.ir",
 		hrefLabel: "mahourabeauty.ir",
-		stack: "Next.js · TypeScript · Docker · GitLab CI/CD",
+		stack: "Next.js · TypeScript · Docker · Hamgit (GitLab) CI/CD",
 		role: "Frontend & Infrastructure",
 		description:
 			"Production cosmetics e-commerce platform — own the Next.js frontend in production with real users, plus the deployment pipeline.",
@@ -96,8 +97,8 @@ const work = [
 		index: "05",
 		name: "AghaAnsari",
 		href: null,
-		stack: "Next.js · TypeScript · Cypress",
-		role: "Frontend & CI/CD",
+		stack: "Next.js · TypeScript · Hamgit (GitLab) CI/CD · Cypress",
+		role: "Frontend & DevOps",
 		description:
 			"Team project consuming a microservices API gateway through clean-architecture boundaries.",
 		bullets: [
@@ -168,7 +169,7 @@ export default function Home() {
 							linkedin.com/in/amin-firouzi
 						</a>
 						<span aria-hidden>·</span>
-						<span>Shiraz, Iran</span>
+						<span>Tehran, Iran</span>
 					</div>
 				</header>
 
@@ -299,10 +300,14 @@ export default function Home() {
 								Self-directed study
 							</h2>
 							<p className="font-sans text-[0.95rem] leading-relaxed text-foreground/90 max-w-[52ch]">
-								Two tracks outside of coursework and client work: frontend
+								Three tracks outside of coursework and client work: frontend
 								performance and architecture — rendering strategy tradeoffs,
-								bundle optimization, SEO/AEO, minimal state scope — and
-								quantitative finance, working through López de Prado&apos;s{" "}
+								bundle optimization, SEO/AEO, minimal state scope; site
+								reliability engineering — observability stacks (Prometheus,
+								Grafana, ELK, Tempo), service-level frameworks (SLI/SLO/SLA),
+								and error budgeting, applied hands-on running Mahoura&apos;s
+								infrastructure solo; and quantitative finance, working through
+								López de Prado&apos;s{" "}
 								<em className="font-display italic">
 									Advances in Financial Machine Learning
 								</em>{" "}
