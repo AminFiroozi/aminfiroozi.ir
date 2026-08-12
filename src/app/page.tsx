@@ -111,7 +111,7 @@ const work = [
 		name: "BombFunding",
 		href: "https://github.com/BombFunding/Frontend",
 		hrefLabel: "github.com/BombFunding/Frontend",
-		stack: "React · TypeScript",
+		stack: "React · JavaScript",
 		role: "Dev Team Lead — Sep 2024 – Feb 2025",
 		description:
 			"Crowdfunding platform, built with a small student team. Led frontend development and coordinated the team end to end.",
@@ -287,11 +287,14 @@ export default function Home() {
 								Teaching
 							</h2>
 							<p className="font-sans text-[0.95rem] leading-relaxed text-foreground/90 max-w-[52ch]">
-								Head TA at IUST since 2023, across Basic Programming,
-								algorithms, AI, databases, software design, and theory of
-								automata — currently leading sections for three courses.
-								Grading is the least interesting part; explaining a stuck
-								concept a second, clearer way is the part that sticks.
+								Head TA at IUST for Basic Programming and Advanced
+								Programming — running the TA team itself is the part I
+								actually enjoy, more than the material. Also TA for
+								algorithms, AI, databases, and theory of automata. For
+								Software Design and Systems Analysis &amp; Design, a
+								different kind of role: Scrum Master, product owner, and
+								frontend technical mentor for student teams working
+								through their capstone projects.
 							</p>
 						</section>
 
