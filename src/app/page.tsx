@@ -81,13 +81,14 @@ const work = [
 	{
 		index: "04",
 		name: "BargheNo",
-		href: null,
+		href: "https://github.com/BargheNo/Frontend",
+		hrefLabel: "github.com/BargheNo/Frontend",
 		stack: "Next.js · TypeScript · Shadcn · Docker · Go",
 		role: "Frontend Team Lead, 7-person team",
 		description:
-			"Solar panel installation and monitoring platform — Software Design course capstone.",
+			"Solar panel installation and monitoring platform — Software Design course capstone. Led the 7-person frontend sub-team.",
 		bullets: [
-			"Led the frontend sub-team: component architecture, task division, code review",
+			"Owned component architecture, task division, and code review across the frontend",
 			"Dockerized the app and built its CI/CD deploy pipeline",
 		],
 	},
@@ -107,20 +108,22 @@ const work = [
 	{
 		index: "06",
 		name: "BombFunding",
-		href: null,
+		href: "https://github.com/BombFunding/Frontend",
+		hrefLabel: "github.com/BombFunding/Frontend",
 		stack: "Next.js · TypeScript",
 		role: "Dev Team Lead — Sep 2024 – Feb 2025",
-		description: "Crowdfunding platform, built with a small student team.",
-		bullets: ["Led frontend development and coordinated the team end to end"],
+		description:
+			"Crowdfunding platform, built with a small student team. Led frontend development and coordinated the team end to end.",
+		bullets: [],
 	},
 	{
 		index: "07",
 		name: "Trok",
 		href: null,
 		stack: "AutoGen · ChromaDB · SentenceTransformer",
-		role: "Personal project",
+		role: "LLM agent hackathon",
 		description:
-			"A Telegram bot for RAG search over my own chat history — ask it what someone said months ago and it finds it.",
+			"Built for an LLM agent hackathon — a Telegram bot for RAG search over my own chat history — ask it what someone said months ago and it finds it.",
 		bullets: [
 			"AutoGen agent + ChromaDB vector store + SentenceTransformer embeddings",
 			"Integrated an Iranian LLM provider (Metis) for local access",
@@ -270,16 +273,18 @@ export default function Home() {
 											<p className="mt-3 font-sans text-[0.95rem] leading-relaxed text-foreground/90">
 												{item.description}
 											</p>
-											<ul className="mt-3 space-y-1.5">
-												{item.bullets.map((bullet) => (
-													<li
-														key={bullet}
-														className="font-sans text-sm leading-relaxed text-foreground/80 pl-4 relative before:content-['—'] before:absolute before:left-0 before:text-muted-foreground"
-													>
-														{bullet}
-													</li>
-												))}
-											</ul>
+											{item.bullets.length > 0 && (
+												<ul className="mt-3 space-y-1.5">
+													{item.bullets.map((bullet) => (
+														<li
+															key={bullet}
+															className="font-sans text-sm leading-relaxed text-foreground/80 pl-4 relative before:content-['—'] before:absolute before:left-0 before:text-muted-foreground"
+														>
+															{bullet}
+														</li>
+													))}
+												</ul>
+											)}
 										</div>
 									</article>
 								))}
