@@ -56,7 +56,7 @@ const work = [
 		name: "Mahoura",
 		href: "https://mahourabeauty.ir",
 		hrefLabel: "mahourabeauty.ir",
-		stack: "Next.js · TypeScript · Docker · GitLab CI/CD · GitHub Actions",
+		stack: "Next.js · TypeScript · Docker · GitLab CI/CD",
 		role: "Frontend & Infrastructure",
 		description:
 			"Production cosmetics e-commerce platform — own the Next.js frontend in production with real users, plus the deployment pipeline.",
@@ -83,25 +83,25 @@ const work = [
 		name: "BargheNo",
 		href: "https://github.com/BargheNo/Frontend",
 		hrefLabel: "github.com/BargheNo/Frontend",
-		stack: "Next.js · TypeScript · Shadcn · Docker · Go",
-		role: "Frontend Team Lead, 7-person team",
+		stack: "Next.js · TypeScript · Shadcn · Docker",
+		role: "Frontend Team Lead, 5-person team",
 		description:
-			"Solar panel installation and monitoring platform — Software Design course capstone. Led the 7-person frontend sub-team.",
+			"Solar panel installation and monitoring platform — Software Design course capstone. Led the 5-person frontend team.",
 		bullets: [
 			"Owned component architecture, task division, and code review across the frontend",
-			"Dockerized the app and built its CI/CD deploy pipeline",
+			"Owned frontend DevOps solo: Dockerized the app and built its CI/CD deploy pipeline",
 		],
 	},
 	{
 		index: "05",
 		name: "AghaAnsari",
 		href: null,
-		stack: "Next.js · TypeScript · Go Microservices · Cypress",
+		stack: "Next.js · TypeScript · Cypress",
 		role: "Frontend & CI/CD",
 		description:
-			"Team project consuming a Go microservices API gateway through clean-architecture boundaries.",
+			"Team project consuming a microservices API gateway through clean-architecture boundaries.",
 		bullets: [
-			"Built pages, data-fetching logic, and a component library against the Go backend",
+			"Built pages, data-fetching logic, and a component library against the API gateway",
 			"Set up CI/CD with Cypress E2E gating every deployment",
 		],
 	},
@@ -110,7 +110,7 @@ const work = [
 		name: "BombFunding",
 		href: "https://github.com/BombFunding/Frontend",
 		hrefLabel: "github.com/BombFunding/Frontend",
-		stack: "Next.js · TypeScript",
+		stack: "React · TypeScript",
 		role: "Dev Team Lead — Sep 2024 – Feb 2025",
 		description:
 			"Crowdfunding platform, built with a small student team. Led frontend development and coordinated the team end to end.",
@@ -202,16 +202,6 @@ export default function Home() {
 									end to end — shipping a Next.js app to real users, building
 									an NLP pipeline over a few million news articles, or
 									teaching the fundamentals to the next cohort of students.
-								</p>
-							</div>
-
-							<div className="border border-border p-5">
-								<p className="font-display italic text-4xl text-accent leading-none">
-									1.8M
-								</p>
-								<p className="mt-2 font-sans text-xs text-muted-foreground leading-relaxed">
-									financial news articles scored across 4 dimensions for the
-									Belief-Dispersion research
 								</p>
 							</div>
 
@@ -342,12 +332,9 @@ export default function Home() {
 					</div>
 				</div>
 
-				<footer className="py-10 border-t border-border flex flex-wrap items-center justify-between gap-4">
+				<footer className="py-10 border-t border-border">
 					<p className="font-sans text-xs text-muted-foreground">
 						Amin Firoozi — aminfiroozi.ir
-					</p>
-					<p className="font-sans text-xs text-muted-foreground">
-						Next.js, deployed on Cloudflare Pages
 					</p>
 				</footer>
 			</div>
