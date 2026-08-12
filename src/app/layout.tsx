@@ -18,13 +18,13 @@ const workSans = Work_Sans({
 
 export const metadata: Metadata = {
 	metadataBase: new URL("https://aminfiroozi.ir"),
-	title: "Amin Firoozi — Frontend Developer",
+	title: "Amin Firoozi",
 	description:
-		"Amin Firoozi, Junior Frontend Developer and Computer Engineering student at IUST. Next.js, React, TypeScript, real-time interfaces, CI/CD.",
+		"Amin Firoozi — Computer Engineering student at IUST. Frontend engineering, financial NLP research, and teaching.",
 	openGraph: {
-		title: "Amin Firoozi — Frontend Developer",
+		title: "Amin Firoozi",
 		description:
-			"Junior Frontend Developer and Computer Engineering student at IUST. Next.js, React, TypeScript, real-time interfaces, CI/CD.",
+			"Computer Engineering student at IUST. Frontend engineering, financial NLP research, and teaching.",
 		url: "https://aminfiroozi.ir",
 		siteName: "Amin Firoozi",
 		images: ["/amin.jpg"],

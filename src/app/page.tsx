@@ -2,10 +2,9 @@ import Image from "next/image";
 
 const skillGroups = [
 	{
-		label: "Core",
+		label: "Frontend & product",
 		items: [
 			"TypeScript",
-			"JavaScript",
 			"React",
 			"Next.js — App & Pages Router",
 			"Tailwind CSS",
@@ -13,50 +12,61 @@ const skillGroups = [
 		],
 	},
 	{
-		label: "Architecture & data",
+		label: "Systems & infra",
 		items: [
-			"SSR / SSG / ISR",
-			"React Server Components",
-			"Zustand · Redux · Context",
-			"WebSocket",
-			"Server-Sent Events",
-			"i18n / RTL",
-		],
-	},
-	{
-		label: "Quality & infra",
-		items: [
-			"Playwright E2E",
-			"Cypress E2E",
+			"Go",
 			"Docker",
 			"GitLab CI/CD",
 			"GitHub Actions",
-			"Nginx",
-			"Go",
 			"PostgreSQL",
 			"Redis",
+			"Nginx",
+		],
+	},
+	{
+		label: "Data & research",
+		items: [
+			"Python",
+			"pandas",
+			"NLP / LLM pipelines",
+			"Statistical regression",
+			"Financial ML",
 		],
 	},
 ];
 
-const projects = [
+const work = [
 	{
 		index: "01",
-		name: "Mahoura",
-		href: "https://mahourabeauty.ir",
-		hrefLabel: "mahourabeauty.ir",
-		stack: "Next.js · TypeScript · Docker · GitLab CI/CD · GitHub Actions",
-		role: "Frontend Developer & Infrastructure",
+		name: "Belief-Dispersion",
+		href: "https://github.com/AminFiroozi/Belief-Dispersion",
+		hrefLabel: "github.com/.../Belief-Dispersion",
+		stack: "Python · NLP · Multi-LLM Pipeline · pandas · Regression",
+		role: "Research, IUST Algorithmic Trading Lab",
 		description:
-			"Production cosmetics e-commerce platform. Own the Next.js frontend in production with real users — every UI feature, fix, and the deployment pipeline.",
+			"Undergraduate research measuring belief dispersion in financial news and whether it predicts market behavior, under IUST's Algorithmic Trading Lab.",
 		bullets: [
-			"Containerized the frontend with Docker multi-stage builds inside a 7-stage GitLab CI/CD pipeline, mirrored by parallel GitHub Actions workflows",
-			"Every deploy is gated on Playwright E2E tests against an isolated test database and container — nothing ships without passing tests",
-			"Built a blue-green deployment strategy: new container health-checked on an alternate port before Nginx swaps upstream, with automatic rollback — ≈1ms switchover, zero downtime",
+			"Built a 4-dimensional LLM scoring pipeline — sentiment, time horizon, index relatability, surprise — across ~1.8M financial news articles, rotating API keys across Gemini, OpenAI, and Groq to run at scale",
+			"Ran regression analysis against S&P 500 returns, reversal, and historical volatility to test the belief-dispersion signal",
+			"Ongoing since May 2025",
 		],
 	},
 	{
 		index: "02",
+		name: "Mahoura",
+		href: "https://mahourabeauty.ir",
+		hrefLabel: "mahourabeauty.ir",
+		stack: "Next.js · TypeScript · Docker · GitLab CI/CD · GitHub Actions",
+		role: "Frontend & Infrastructure",
+		description:
+			"Production cosmetics e-commerce platform — own the Next.js frontend in production with real users, plus the deployment pipeline.",
+		bullets: [
+			"Every deploy is gated on Playwright E2E tests against an isolated test database and container",
+			"Blue-green deploys: new container health-checked on an alternate port before Nginx swaps upstream, with automatic rollback — ≈1ms switchover, zero downtime",
+		],
+	},
+	{
+		index: "03",
 		name: "PixelCinema",
 		href: null,
 		stack: "Next.js · TypeScript · WebSocket · SSE · Shadcn · i18n",
@@ -64,13 +74,12 @@ const projects = [
 		description:
 			"Local frontend for cinema server management, built around a custom video player controller talking to a server-side media process over REST.",
 		bullets: [
-			"WebSocket for real-time bidirectional player state sync, SSE for live progress on downloads and device copy operations — no polling",
+			"WebSocket for real-time bidirectional player state sync, SSE for live download and device-copy progress — no polling",
 			"Multi-language localization with dynamic locale switching and RTL-aware layouts",
-			"Custom drag-and-drop interface for reordering cinema content with backend state sync",
 		],
 	},
 	{
-		index: "03",
+		index: "04",
 		name: "BargheNo",
 		href: null,
 		stack: "Next.js · TypeScript · Shadcn · Docker · Go",
@@ -79,11 +88,11 @@ const projects = [
 			"Solar panel installation and monitoring platform — Software Design course capstone.",
 		bullets: [
 			"Led the frontend sub-team: component architecture, task division, code review",
-			"Owned frontend containerization and CI/CD: Dockerized the app and built the automated deploy pipeline",
+			"Dockerized the app and built its CI/CD deploy pipeline",
 		],
 	},
 	{
-		index: "04",
+		index: "05",
 		name: "AghaAnsari",
 		href: null,
 		stack: "Next.js · TypeScript · Go Microservices · Cypress",
@@ -92,7 +101,29 @@ const projects = [
 			"Team project consuming a Go microservices API gateway through clean-architecture boundaries.",
 		bullets: [
 			"Built pages, data-fetching logic, and a component library against the Go backend",
-			"Set up the CI/CD pipeline with Cypress E2E gating every deployment",
+			"Set up CI/CD with Cypress E2E gating every deployment",
+		],
+	},
+	{
+		index: "06",
+		name: "BombFunding",
+		href: null,
+		stack: "Next.js · TypeScript",
+		role: "Dev Team Lead — Sep 2024 – Feb 2025",
+		description: "Crowdfunding platform, built with a small student team.",
+		bullets: ["Led frontend development and coordinated the team end to end"],
+	},
+	{
+		index: "07",
+		name: "Trok",
+		href: null,
+		stack: "AutoGen · ChromaDB · SentenceTransformer",
+		role: "Personal project",
+		description:
+			"A Telegram bot for RAG search over my own chat history — ask it what someone said months ago and it finds it.",
+		bullets: [
+			"AutoGen agent + ChromaDB vector store + SentenceTransformer embeddings",
+			"Integrated an Iranian LLM provider (Metis) for local access",
 		],
 	},
 ];
@@ -103,7 +134,7 @@ export default function Home() {
 			<div className="mx-auto max-w-6xl px-6 md:px-10">
 				<header className="pt-20 pb-12 md:pt-28 md:pb-16 border-b border-border">
 					<p className="animate-fade-in-up font-sans text-xs md:text-sm tracking-[0.3em] uppercase text-accent mb-5">
-						Frontend Developer — IUST
+						Computer Engineering — IUST
 					</p>
 					<h1 className="animate-fade-in-up delay-100 font-display italic font-normal text-6xl md:text-8xl leading-[0.95] text-balance">
 						Amin Firoozi
@@ -162,22 +193,22 @@ export default function Home() {
 									Summary
 								</h2>
 								<p className="font-sans text-[0.95rem] leading-relaxed text-foreground/90">
-									Computer Engineering student at IUST with hands-on
-									production frontend experience — real-time interfaces
-									over WebSocket and SSE, multi-language localization,
-									custom media player controls, and E2E-gated CI/CD.
-									TypeScript-first and comfortable owning the full frontend
-									surface, from component architecture to deployment.
+									Computer Engineering student at IUST, split between
+									production frontend work and undergraduate research on
+									financial market sentiment. Comfortable owning a problem
+									end to end — shipping a Next.js app to real users, building
+									an NLP pipeline over a few million news articles, or
+									teaching the fundamentals to the next cohort of students.
 								</p>
 							</div>
 
 							<div className="border border-border p-5">
 								<p className="font-display italic text-4xl text-accent leading-none">
-									≈1ms
+									1.8M
 								</p>
 								<p className="mt-2 font-sans text-xs text-muted-foreground leading-relaxed">
-									blue-green deploy switchover on Mahoura — health-checked
-									on an alternate port, zero downtime for users
+									financial news articles scored across 4 dimensions for the
+									Belief-Dispersion research
 								</p>
 							</div>
 
@@ -200,47 +231,47 @@ export default function Home() {
 					</aside>
 
 					<div className="md:col-span-8">
-						<section id="projects">
+						<section id="work">
 							<h2 className="font-sans text-xs tracking-[0.25em] uppercase text-accent mb-8">
-								Projects
+								Selected work
 							</h2>
 							<div className="space-y-14">
-								{projects.map((project) => (
+								{work.map((item) => (
 									<article
-										key={project.index}
+										key={item.index}
 										className="grid grid-cols-[2.5rem_1fr] gap-x-4 md:gap-x-6"
 									>
 										<span className="font-display italic text-2xl text-muted-foreground pt-1">
-											{project.index}
+											{item.index}
 										</span>
 										<div>
 											<div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-border pb-3">
 												<h3 className="font-display text-2xl md:text-[1.75rem]">
-													{project.name}
+													{item.name}
 												</h3>
-												{project.href ? (
+												{item.href ? (
 													<a
-														href={project.href}
+														href={item.href}
 														target="_blank"
 														rel="noopener noreferrer"
 														className="font-sans text-sm text-accent hover:underline underline-offset-4"
 													>
-														{project.hrefLabel}
+														{item.hrefLabel}
 													</a>
 												) : (
 													<span className="font-sans text-sm text-muted-foreground">
-														{project.role}
+														{item.role}
 													</span>
 												)}
 											</div>
 											<p className="mt-3 font-sans text-xs tracking-wide text-muted-foreground">
-												{project.stack}
+												{item.stack}
 											</p>
 											<p className="mt-3 font-sans text-[0.95rem] leading-relaxed text-foreground/90">
-												{project.description}
+												{item.description}
 											</p>
 											<ul className="mt-3 space-y-1.5">
-												{project.bullets.map((bullet) => (
+												{item.bullets.map((bullet) => (
 													<li
 														key={bullet}
 														className="font-sans text-sm leading-relaxed text-foreground/80 pl-4 relative before:content-['—'] before:absolute before:left-0 before:text-muted-foreground"
@@ -255,18 +286,32 @@ export default function Home() {
 							</div>
 						</section>
 
-						<section id="studies" className="mt-20 pt-12 border-t border-border">
+						<section id="teaching" className="mt-20 pt-12 border-t border-border">
+							<h2 className="font-sans text-xs tracking-[0.25em] uppercase text-accent mb-5">
+								Teaching
+							</h2>
+							<p className="font-sans text-[0.95rem] leading-relaxed text-foreground/90 max-w-[52ch]">
+								Head TA at IUST since 2023, across Basic Programming,
+								algorithms, AI, databases, software design, and theory of
+								automata — currently leading sections for three courses.
+								Grading is the least interesting part; explaining a stuck
+								concept a second, clearer way is the part that sticks.
+							</p>
+						</section>
+
+						<section id="studies" className="mt-16 pt-12 border-t border-border">
 							<h2 className="font-sans text-xs tracking-[0.25em] uppercase text-accent mb-5">
 								Self-directed study
 							</h2>
 							<p className="font-sans text-[0.95rem] leading-relaxed text-foreground/90 max-w-[52ch]">
-								Ongoing focus on frontend performance and architecture:
-								choosing SSR, SSG, ISR, or client rendering per route based
-								on data freshness and SEO cost; route-level code splitting,
-								dynamic imports, and image optimization; SEO/AEO through
-								semantic HTML, Open Graph, and structured data; and picking
-								the minimal state scope — context, URL, or server state —
-								for each piece of UI.
+								Two tracks outside of coursework and client work: frontend
+								performance and architecture — rendering strategy tradeoffs,
+								bundle optimization, SEO/AEO, minimal state scope — and
+								quantitative finance, working through López de Prado&apos;s{" "}
+								<em className="font-display italic">
+									Advances in Financial Machine Learning
+								</em>{" "}
+								and building supporting data pipelines for the research above.
 							</p>
 						</section>
 
